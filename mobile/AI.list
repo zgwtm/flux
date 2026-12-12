@@ -616,6 +616,8 @@ DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,identrust.com
 DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN,api3.siftscience.com
 DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN,copilot-proxy.githubusercontent.com

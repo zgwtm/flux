@@ -10,3 +10,5 @@ payload:
 - DOMAIN-SUFFIX,auth0.com
 - DOMAIN-SUFFIX,identrust.com
 - DOMAIN-SUFFIX,hcaptcha.com
+- DOMAIN-SUFFIX,withpersona.com
+- DOMAIN,api3.siftscience.com
